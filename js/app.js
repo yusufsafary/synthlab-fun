@@ -6,25 +6,26 @@ function drawSeed(){
  const input=document.getElementById('seedInput');const label=document.getElementById('seedLabel');
  const raw=(input&&input.value.trim())||'7A3F';const seed=hashSeed(raw);const r=rng(seed);
  const ctx=c.getContext('2d');const W=c.width,H=c.height;
- ctx.fillStyle='#0a0518';ctx.fillRect(0,0,W,H);
- const cx=W*(.35+r()*.3),cy=H*(.35+r()*.3);
- for(let i=78;i>0;i--){const rad=i*9+r()*8;const hue=255+r()*70;
-  ctx.beginPath();ctx.strokeStyle=`hsla(${hue},90%,${45+r()*30}%,${.25+r()*.6})`;ctx.lineWidth=1+r()*2.4;
-  for(let a=0;a<=Math.PI*2+.1;a+=.06){const wob=1+.16*Math.sin(a*(3+Math.floor(r()*5))+i*.35);
+ ctx.fillStyle='#0a0614';ctx.fillRect(0,0,W,H);
+ const cx=W*(.35+r()*.3),cy=H*(.35+r()*.3);const fam=3+Math.floor(r()*5);
+ for(let i=84;i>0;i--){const rad=i*9.5+r()*8;const hue=252+r()*72;
+  ctx.beginPath();ctx.strokeStyle=`hsla(${hue},92%,${42+r()*34}%,${.22+r()*.62})`;ctx.lineWidth=.8+r()*2.6;
+  for(let a=0;a<=Math.PI*2+.1;a+=.055){const wob=1+.17*Math.sin(a*fam+i*.35);
    const x=cx+Math.cos(a)*rad*wob,y=cy+Math.sin(a)*rad*wob;a===0?ctx.moveTo(x,y):ctx.lineTo(x,y)}ctx.stroke()}
- ctx.strokeStyle='rgba(103,232,249,.9)';ctx.lineWidth=2.5;ctx.beginPath();
- for(let x=0;x<=W;x+=6){const y=cy+Math.sin(x*.02+seed%9)*70*Math.sin(x*.004+1);x===0?ctx.moveTo(x,y):ctx.lineTo(x,y)}ctx.stroke();
- for(let i=0;i<260;i++){ctx.fillStyle=`rgba(255,255,255,${r()*.85})`;ctx.fillRect(r()*W,r()*H,1.6,1.6)}
- ctx.fillStyle='rgba(242,236,255,.92)';ctx.font='700 22px monospace';ctx.fillText('SYNTHLAB · SEED '+raw.toUpperCase(),28,H-30);
- if(label)label.textContent='Seed '+raw.toUpperCase()+' · signal '+(55+r()*45).toFixed(1);
+ ctx.strokeStyle='rgba(125,232,247,.92)';ctx.lineWidth=2.6;ctx.beginPath();
+ for(let x=0;x<=W;x+=6){const y=cy+Math.sin(x*.02+seed%9)*76*Math.sin(x*.004+1);x===0?ctx.moveTo(x,y):ctx.lineTo(x,y)}ctx.stroke();
+ for(let i=0;i<300;i++){ctx.fillStyle=`rgba(243,236,221,${r()*.85})`;ctx.fillRect(r()*W,r()*H,1.7,1.7)}
+ ctx.fillStyle='rgba(243,236,221,.94)';ctx.font='700 21px monospace';
+ ctx.fillText('SYNTHLAB · STUDY · SEED '+raw.toUpperCase(),26,H-28);
+ if(label)label.textContent='Study seed '+raw.toUpperCase()+' · resonance '+(55+r()*45).toFixed(1);
 }
 let audioCtx=null,oscNodes=[];
 function playSeed(){
  const input=document.getElementById('seedInput');const raw=(input&&input.value.trim())||'7A3F';
  const seed=hashSeed(raw);const r=rng(seed);
  if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();
- audioCtx.resume();stopSeed();
- const master=audioCtx.createGain();master.gain.value=.16;master.connect(audioCtx.destination);oscNodes.push(master);
+ audioCtx.resume();stopSeed(true);
+ const master=audioCtx.createGain();master.gain.value=.15;master.connect(audioCtx.destination);oscNodes.push(master);
  const root=82.41*Math.pow(2,Math.floor(r()*5)/12);
  [1,1.5,2,3].forEach((m,i)=>{const o=audioCtx.createOscillator(),g=audioCtx.createGain();
   o.type=i?'sine':'triangle';o.frequency.value=root*m;g.gain.value=.5/(i+1);
@@ -33,16 +34,23 @@ function playSeed(){
  for(let i=0;i<16;i++){const o=audioCtx.createOscillator(),g=audioCtx.createGain();
   o.type='sine';o.frequency.value=root*2*Math.pow(2,scale[Math.floor(r()*scale.length)]/12);
   const t=audioCtx.currentTime+i*.36;g.gain.setValueAtTime(0,t);
-  g.gain.linearRampToValueAtTime(.34,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+.55);
+  g.gain.linearRampToValueAtTime(.32,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+.55);
   o.connect(g);g.connect(master);o.start(t);o.stop(t+.6);oscNodes.push(o)}
- const btn=document.getElementById('playBtn');if(btn)btn.textContent='PLAYING · TAP STOP';
+ const btn=document.getElementById('playBtn');if(btn)btn.textContent='SOUNDING · TAP STOP';
 }
-function stopSeed(){oscNodes.forEach(n=>{try{n.stop?n.stop():n.disconnect()}catch(e){}});oscNodes=[];
- const btn=document.getElementById('playBtn');if(btn)btn.textContent='PLAY SEED SOUND'}
+function stopSeed(keep){oscNodes.forEach(n=>{try{n.stop?n.stop():n.disconnect()}catch(e){}});oscNodes=[];
+ if(!keep){const btn=document.getElementById('playBtn');if(btn)btn.textContent='▶ PLAY STUDY'}}
+function toggleHero(){
+ const v=document.getElementById('heroVideo');const labels=document.querySelectorAll('.listen-label');
+ if(!v){window.location.href='/sound';return}
+ if(v.muted){v.muted=false;v.play();labels.forEach(l=>l.textContent='■ SILENCE MOVEMENT I')}
+ else{v.muted=true;labels.forEach(l=>l.textContent='▶ LISTEN · MOVEMENT I')}
+}
 document.addEventListener('DOMContentLoaded',()=>{drawSeed();
  const b=document.getElementById('seedBtn');if(b)b.addEventListener('click',drawSeed);
  const p=document.getElementById('playBtn');if(p)p.addEventListener('click',playSeed);
- const s=document.getElementById('stopBtn');if(s)s.addEventListener('click',stopSeed);
+ const s=document.getElementById('stopBtn');if(s)s.addEventListener('click',()=>stopSeed(false));
  const rnd=document.getElementById('randomBtn');if(rnd)rnd.addEventListener('click',()=>{
   document.getElementById('seedInput').value=Math.floor(Math.random()*65535).toString(16).toUpperCase().padStart(4,'0');drawSeed()});
+ document.querySelectorAll('.listen-btn').forEach(x=>x.addEventListener('click',toggleHero));
 });

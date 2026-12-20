@@ -1,9 +1,9 @@
 # SYNTHLAB
-Generative experiments with living sound, synthesized in ink on Ink chain.
+A gallery of generative works, each accession drawn and voiced from seed, on Ink.
 Website: https://synthlab.fun
-Experiments: https://synthlab.fun/collection
-Sound: https://synthlab.fun/sound
-Docs: https://synthlab.fun/docs
-Whitepaper: https://synthlab.fun/whitepaper
-Tokenomics: https://synthlab.fun/tokenomics
-Status: Mint Soon. No contract deployed yet. No token launched yet. Supply and price unannounced.
+Programme: https://synthlab.fun/collection
+Listening room: https://synthlab.fun/sound
+Programme notes: https://synthlab.fun/docs
+Curatorial essay: https://synthlab.fun/whitepaper
+Token status: https://synthlab.fun/tokenomics
+Status: Mint Soon, edition forthcoming. No contract deployed yet. No token launched yet. Edition size and price unannounced.

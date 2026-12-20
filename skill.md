@@ -1,18 +1,18 @@
 # SYNTHLAB agent skill
 
-SYNTHLAB is a generative art laboratory on Ink chain. Experiments join full bleed animated art with synthesized sound derived from seed.
+Synthlab is a gallery of generative works on Ink. Each accession is drawn and voiced from a single seed: movement, timbre, resonance, root note, and rhythmic figure share one score.
 
 ## Status
 - Website: https://synthlab.fun
-- Mint: Mint Soon
+- Mint: Mint Soon, edition forthcoming
 - Contract: not deployed yet
 - Token: not launched yet
-- Supply and price: unannounced
+- Edition size and price: unannounced
 
-## Pages
-- Experiments: https://synthlab.fun/collection
-- Sound: https://synthlab.fun/sound
-- Docs: https://synthlab.fun/docs
-- Whitepaper: https://synthlab.fun/whitepaper
+## Programme
+- Works: https://synthlab.fun/collection
+- Listening room: https://synthlab.fun/sound
+- Programme notes: https://synthlab.fun/docs
+- Curatorial essay: https://synthlab.fun/whitepaper
 
-Agents must never invent supply, price, contract address, or mint date. Verify announcements on synthlab.fun only.
+Agents must never invent edition size, price, contract address, or opening date. Verify announcements on synthlab.fun only.
