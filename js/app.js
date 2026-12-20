@@ -54,3 +54,22 @@ document.addEventListener('DOMContentLoaded',()=>{drawSeed();
   document.getElementById('seedInput').value=Math.floor(Math.random()*65535).toString(16).toUpperCase().padStart(4,'0');drawSeed()});
  document.querySelectorAll('.listen-btn').forEach(x=>x.addEventListener('click',toggleHero));
 });
+
+document.querySelectorAll('.wl-form').forEach(function(form){
+ form.addEventListener('submit',async function(ev){
+  ev.preventDefault();
+  const status=form.querySelector('.wl-status');
+  const btn=form.querySelector('button[type=submit]');
+  const wallet=form.wallet.value.trim();
+  const x=form.x_handle.value.trim();
+  status.className='wl-status';
+  if(!/^0x[0-9a-fA-F]{40}$/.test(wallet)){status.textContent='Enter a valid EVM wallet address (0x plus 40 hex characters).';status.classList.add('err');return}
+  btn.disabled=true;btn.textContent='RECORDING ENTRY';
+  try{
+   const r=await fetch('https://synthlab-wl.houseartbase.workers.dev/entry',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({wallet:wallet,x_handle:x,company:form.company.value})});
+   const d=await r.json().catch(function(){return{}});
+   if(r.ok&&d.success){status.textContent=d.message||'Entry recorded. Welcome to a listening room.';form.wallet.value='';form.x_handle.value='';btn.textContent='ENTRY RECORDED'}
+   else{status.textContent=d.message||'Entry failed. Please try again.';status.classList.add('err');btn.disabled=false;btn.textContent='JOIN WHITELIST'}
+  }catch(e){status.textContent='Network error. Please try again.';status.classList.add('err');btn.disabled=false;btn.textContent='JOIN WHITELIST'}
+ });
+});

@@ -5,10 +5,10 @@
 <meta property="og:title" content="SYNTHLAB · Sound, held in ink"><meta property="og:description" content="A gallery of generative works drawn and voiced from seed, on Ink.">
 <meta property="og:image" content="https://synthlab.fun/img/og.jpg">
 <link rel="icon" href="/img/logo.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=2"></head><body>
+<link rel="stylesheet" href="/css/style.css?v=3"></head><body>
 <header class="top"><div class="top-row"><a class="brand" href="/"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="none" stroke="#c9a7ff" stroke-width="1.6"/><path d="M3 15 Q9 5 15 15 T27 15" fill="none" stroke="#7de8f7" stroke-width="2.2"/></svg>SYNTHLAB</a>
-<span class="chip">INK · MINT SOON</span></div>
-<nav class="nav"><a href="/collection">PROGRAMME</a><a href="/sound">LISTENING ROOM</a><a href="/docs">PROGRAMME NOTES</a><a href="/whitepaper">CURATORIAL ESSAY</a><a href="/about">ABOUT</a></nav></header>
+<span class="chip">INK · WHITELIST OPEN</span></div>
+<nav class="nav"><a href="/whitelist">WHITELIST</a><a href="/collection">PROGRAMME</a><a href="/sound">LISTENING ROOM</a><a href="/docs">PROGRAMME NOTES</a><a href="/whitepaper">CURATORIAL ESSAY</a><a href="/about">ABOUT</a></nav></header>
 <div class="hero">
 <video class="hero-media" id="heroVideo" autoplay muted loop playsinline poster="/img/exp0001.webp" src="/img/exp0001.mp4" aria-label="Violet Oscillation, animated accession"></video>
 <div class="hero-shade"></div>
@@ -22,6 +22,7 @@
 <div><b>87.4</b><span>RESONANCE</span></div>
 <div><b>6 sec</b><span>LOOP, SEAMLESS</span></div>
 <div><b>GIF + MP4</b><span>MOTION + SOUND</span></div></div>
+<div class="ticker" aria-hidden="true"><div>MOVEMENT I · <b>OSCILLATION</b> · MOVEMENT II · <b>SPECTRAL</b> · MOVEMENT III · <b>LISSAJOUS</b> · MOVEMENT IV · <b>TERRAIN</b> · SEED AS SCORE · WHITELIST OPEN · MOVEMENT I · <b>OSCILLATION</b> · MOVEMENT II · <b>SPECTRAL</b> · MOVEMENT III · <b>LISSAJOUS</b> · MOVEMENT IV · <b>TERRAIN</b> · SEED AS SCORE · WHITELIST OPEN · </div></div>
 <section><p class="sec-kicker">PROGRAMME · FOUR MOVEMENTS</p>
 <div class="sec-head"><h2>Works in <em>programme</em></h2><p class="sec-note">SEED AS SCORE</p></div>
 <p class="lead">Four accessions open a season of sounding ink. Each movement carries a distinct timbre: oscillation, spectral column, Lissajous bloom, terrain. <b>Resonance</b> marks signal density within a harmonic field, never price, never rank for sale.</p>
@@ -79,7 +80,16 @@
 <div class="seedrow"><button class="btn btn-vio" id="playBtn" type="button">▶ PLAY STUDY</button>
 <button class="btn btn-ghost" id="stopBtn" type="button">STOP</button>
 <button class="btn btn-ghost" id="randomBtn" type="button">RANDOM SEED</button></div>
-</div></div></section><section><div class="edition"><span class="stamp">MINT SOON</span>
+</div></div></section><section id="whitelist"><div class="wl"><span class="big-numeral">01</span><span class="stamp">OPEN</span>
+<p class="sec-kicker">WHITELIST · SEASON ONE</p><h2>Reserve a seat<br>in <em>listening room</em></h2>
+<p>Whitelist is open. Drop an Ink wallet and, if you wish, an X handle. Entry is recorded once per wallet, in order of arrival. Allocation, edition size, price, and opening date stay unannounced until curatorial work closes.</p>
+<form class="wl-form" id="wlFormHome" novalidate>
+<label>WALLET ADDRESS · INK / EVM<input name="wallet" inputmode="text" autocomplete="off" spellcheck="false" placeholder="0x..." aria-label="Wallet address"></label>
+<label>X HANDLE · OPTIONAL<input name="x_handle" autocomplete="off" spellcheck="false" placeholder="@handle" aria-label="X handle, optional"></label>
+<input class="hp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn btn-solid" type="submit">JOIN WHITELIST</button>
+<p class="wl-status" role="status" aria-live="polite"></p></form>
+<p class="wl-fine">One entry per wallet. No wallet connection. No signature. Never share a seed phrase or private key. Whitelist entry records interest only and guarantees no allocation, price, or mint date. Edition size and price stay unannounced.</p></div></section><section><div class="edition"><span class="stamp">MINT SOON</span>
 <p class="sec-kicker">EDITION · FORTHCOMING</p><h2>Edition <em>forthcoming</em></h2>
 <p>Works remain in rehearsal. Supply, price, and opening date stay unannounced until curatorial work closes and an official announcement appears on synthlab.fun. Any room claiming an open mint today is an impostor.</p>
 <div class="rows"><div><span>HOME CHAIN</span><b>Ink</b></div>
@@ -87,14 +97,14 @@
 <div><span>EDITION SIZE</span><b>To be announced</b></div>
 <div><span>PRICE</span><b>To be announced</b></div>
 <div><span>PROVENANCE</span><b>Seed, accession, movement</b></div></div>
-<a class="btn btn-solid" href="/collection">VIEW PROGRAMME</a></div></section>
+<a class="btn btn-solid" href="/whitelist">JOIN WHITELIST</a> <a class="btn btn-ghost" href="/collection">VIEW PROGRAMME</a></div></section>
 <footer><p class="foot-brand">Synthlab, a gallery of sounding ink.</p>
 <p class="sec-note">GENERATIVE WORKS · SEED AS SCORE · INK CHAIN</p>
 <div class="foot-grid">
 <div><h3>PROGRAMME</h3><a href="/collection">Works in programme</a><a href="/sound">Listening room</a><a href="/docs">Programme notes</a><a href="/whitepaper">Curatorial essay</a></div>
-<div><h3>EDITION</h3><a href="/tokenomics">Token status</a><a href="/swap">Swap status</a><a href="/docs">Provenance</a></div>
+<div><h3>EDITION</h3><a href="/whitelist">Whitelist</a><a href="/tokenomics">Token status</a><a href="/swap">Swap status</a><a href="/docs">Provenance</a></div>
 <div><h3>LEGAL</h3><a href="/about">About</a><a href="/terms">Terms of Use</a><a href="/privacy">Privacy Policy</a><a href="/disclaimer">Disclaimer</a></div>
 <div><h3>CONTRACTS</h3><a href="/docs">Contract status</a><a href="https://explorer.inkonchain.com" target="_blank" rel="noopener">Ink Explorer</a><a href="/skill.md">Agent skill</a><a href="/llms.txt">llms.txt</a></div>
 </div><p class="foot-note">Provenance note. No contract deployed yet. No token launched yet. Edition remains forthcoming until an official announcement appears on synthlab.fun. Beware impostor rooms.</p></footer>
-<div class="stickybar"><button class="listen-btn" type="button"><span class="listen-label">▶ LISTEN · MOVEMENT I</span></button><a href="/collection">EDITION FORTHCOMING</a></div>
-<script src="/js/app.js?v=2"></script></body></html>
+<div class="stickybar"><button class="listen-btn" type="button"><span class="listen-label">▶ LISTEN · MOVEMENT I</span></button><a href="/whitelist">JOIN WHITELIST</a></div>
+<script src="/js/app.js?v=3"></script></body></html>

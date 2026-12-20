@@ -112,6 +112,33 @@ footer{border-top:1px solid var(--line);padding:44px 18px 40px;max-width:1440px;
 .foot-grid a{display:flex;align-items:center;min-height:40px;color:var(--mut);font-size:14px}
 .foot-grid a:hover{color:var(--bone)}
 .foot-note{margin-top:32px;color:var(--mut);font-size:11px;letter-spacing:.1em;line-height:1.8;border-top:1px solid var(--line);padding-top:20px}
+
+/* v3 staff motif + whitelist */
+body{background-image:repeating-linear-gradient(180deg,transparent 0 118px,rgba(243,236,221,.028) 118px 119px,transparent 119px 124px,rgba(243,236,221,.028) 124px 125px,transparent 125px 130px,rgba(243,236,221,.028) 130px 131px,transparent 131px 136px,rgba(243,236,221,.028) 136px 137px,transparent 137px 142px,rgba(243,236,221,.028) 142px 143px,transparent 143px 240px)}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.ticker{overflow:hidden;border-bottom:1px solid var(--line);padding:12px 0;white-space:nowrap}
+.ticker div{display:inline-block;animation:tick 36s linear infinite;font-size:10px;letter-spacing:.32em;color:var(--mut)}
+.ticker b{color:var(--vio2);font-weight:600}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker div{animation:none}html{scroll-behavior:auto}}
+.plate figure img{transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.plate:hover figure img{transform:scale(1.035)}
+.work{transition:background .3s}.work:hover{background:rgba(157,107,255,.06)}
+.wl{border:1px solid var(--line2);padding:34px 22px;position:relative;overflow:hidden;background:radial-gradient(120% 180% at 88% 0%,#341a73,var(--room2) 58%)}
+.wl h2{font-family:Fraunces,Georgia,serif;font-weight:340;font-size:clamp(42px,11vw,72px);line-height:.98}
+.wl h2 em{font-style:italic;color:var(--vio2)}
+.wl>p{color:var(--mut);line-height:1.8;margin:16px 0 22px;max-width:640px;font-size:15px}
+.wl-form{display:grid;gap:12px;max-width:640px}
+.wl-form label{font-size:10px;letter-spacing:.26em;color:var(--mut);display:grid;gap:8px}
+.wl-form input{width:100%}
+.wl-form .btn{width:100%}
+.wl-status:empty{min-height:0}.wl-status{min-height:24px;font-size:14px;line-height:1.6;color:var(--cyan)}
+.wl-status.err{color:#ff9db1}
+.wl-fine{font-size:11px;letter-spacing:.08em;color:var(--mut);line-height:1.8;margin-top:6px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.big-numeral{position:absolute;right:8px;top:-28px;font-family:Fraunces,Georgia,serif;font-style:italic;font-size:150px;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(201,167,255,.35);pointer-events:none}
+@media(min-width:900px){.wl{padding:60px}.wl-form{grid-template-columns:1.4fr 1fr}.wl-form .btn{grid-column:1/-1;width:auto;justify-self:start;padding-left:34px;padding-right:34px}.big-numeral{font-size:230px;right:34px}}
+
 @media(min-width:900px){
  body{padding-bottom:0}.stickybar{display:none}
  .top-row{padding:16px 48px 2px}.nav{padding:2px 36px 10px}

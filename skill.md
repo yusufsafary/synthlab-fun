@@ -4,12 +4,14 @@ Synthlab is a gallery of generative works on Ink. Each accession is drawn and vo
 
 ## Status
 - Website: https://synthlab.fun
+- Whitelist: open at https://synthlab.fun/whitelist, one entry per wallet, X handle optional
 - Mint: Mint Soon, edition forthcoming
 - Contract: not deployed yet
 - Token: not launched yet
 - Edition size and price: unannounced
 
 ## Programme
+- Whitelist: https://synthlab.fun/whitelist
 - Works: https://synthlab.fun/collection
 - Listening room: https://synthlab.fun/sound
 - Programme notes: https://synthlab.fun/docs

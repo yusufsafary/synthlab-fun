@@ -1,9 +1,10 @@
 # SYNTHLAB
 A gallery of generative works, each accession drawn and voiced from seed, on Ink.
 Website: https://synthlab.fun
+Whitelist: https://synthlab.fun/whitelist
 Programme: https://synthlab.fun/collection
 Listening room: https://synthlab.fun/sound
 Programme notes: https://synthlab.fun/docs
 Curatorial essay: https://synthlab.fun/whitepaper
 Token status: https://synthlab.fun/tokenomics
-Status: Mint Soon, edition forthcoming. No contract deployed yet. No token launched yet. Edition size and price unannounced.
+Status: Whitelist open, one entry per wallet. Mint Soon, edition forthcoming. No contract deployed yet. No token launched yet. Edition size and price unannounced.
