@@ -5,7 +5,7 @@ Synthlab is a gallery of generative works on Ink. Each accession is drawn and vo
 ## Status
 - Website: https://synthlab.fun
 - Launch model: token first on Hookit, home chain Ink
-- Token status: Launch Soon, not live yet, no contract deployed yet
+- Token status: Launching January, 14:00 UTC, not live yet, no contract deployed yet
 - NFT: holder phase after token launch; snapshot timing, eligibility, allocation, and mechanics to be announced
 - Whitelist: open at https://synthlab.fun/whitelist, one entry per wallet, X handle optional; entry guarantees no allocation
 - Supply, price, edition size, dates: unannounced

@@ -8,4 +8,4 @@ Programme notes: https://synthlab.fun/docs
 Curatorial essay: https://synthlab.fun/whitepaper
 Tokenomics: https://synthlab.fun/tokenomics
 Swap status: https://synthlab.fun/swap
-Status: Token first on Hookit, home chain Ink. Launch Soon, not live yet. No contract deployed yet, no token launched yet. NFT holder phase follows after launch; snapshot timing, eligibility, and allocation to be announced. Whitelist open, one entry per wallet, entry guarantees no allocation. Supply, price, edition size, and dates unannounced.
+Status: Token first on Hookit, home chain Ink. Launching January, 14:00 UTC, not live yet. No contract deployed yet, no token launched yet. NFT holder phase follows after launch; snapshot timing, eligibility, and allocation to be announced. Whitelist open, one entry per wallet, entry guarantees no allocation. Supply, price, and edition size unannounced. January launch date unannounced; launch time 14:00 UTC.
