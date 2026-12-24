@@ -158,3 +158,15 @@ body{background-image:repeating-linear-gradient(180deg,transparent 0 118px,rgba(
  .page-hero{padding:84px 48px 6px}
  footer{padding:60px 48px 48px}.foot-grid{grid-template-columns:2fr 1fr 1fr 1fr}
 }
+/* v4 token first */
+.hero-copy .kicker{padding-right:34px;line-height:1.9}
+.venue{display:flex;align-items:center;gap:14px;flex-wrap:wrap;border:1px solid var(--line2);padding:16px 18px;margin:0 0 34px;background:rgba(18,10,38,.55)}
+.venue-mark{font-weight:700;letter-spacing:.3em;font-size:15px}
+.venue-x{color:var(--cyan)}
+.venue-note{font-size:9px;letter-spacing:.24em;color:var(--mut);line-height:1.9}
+.phases{display:grid;grid-template-columns:1fr;border-top:1px solid var(--line2)}
+.phase{position:relative;padding:26px 0 30px;border-bottom:1px solid var(--line);overflow:hidden}
+.phase-num{position:absolute;right:0;top:4px;font-family:Fraunces,Georgia,serif;font-style:italic;font-size:88px;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(201,167,255,.4)}
+.phase h3{font-family:Fraunces,Georgia,serif;font-weight:400;font-style:italic;font-size:34px;margin:6px 0 10px}
+.phase p:last-child{color:var(--mut);line-height:1.8;font-size:15px;max-width:520px;padding-right:70px}
+@media(min-width:900px){.phases{grid-template-columns:repeat(3,1fr)}.phase{padding:30px 28px 36px 0;border-bottom:none;border-right:1px solid var(--line)}.phase+.phase{padding-left:28px}.phase:last-child{border-right:none}.phase p:last-child{padding-right:0}}

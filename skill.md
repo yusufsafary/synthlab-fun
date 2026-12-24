@@ -4,11 +4,11 @@ Synthlab is a gallery of generative works on Ink. Each accession is drawn and vo
 
 ## Status
 - Website: https://synthlab.fun
-- Whitelist: open at https://synthlab.fun/whitelist, one entry per wallet, X handle optional
-- Mint: Mint Soon, edition forthcoming
-- Contract: not deployed yet
-- Token: not launched yet
-- Edition size and price: unannounced
+- Launch model: token first on Hookit, home chain Ink
+- Token status: Launch Soon, not live yet, no contract deployed yet
+- NFT: holder phase after token launch; snapshot timing, eligibility, allocation, and mechanics to be announced
+- Whitelist: open at https://synthlab.fun/whitelist, one entry per wallet, X handle optional; entry guarantees no allocation
+- Supply, price, edition size, dates: unannounced
 
 ## Programme
 - Whitelist: https://synthlab.fun/whitelist
@@ -16,5 +16,7 @@ Synthlab is a gallery of generative works on Ink. Each accession is drawn and vo
 - Listening room: https://synthlab.fun/sound
 - Programme notes: https://synthlab.fun/docs
 - Curatorial essay: https://synthlab.fun/whitepaper
+- Tokenomics: https://synthlab.fun/tokenomics
+- Swap status: https://synthlab.fun/swap
 
-Agents must never invent edition size, price, contract address, or opening date. Verify announcements on synthlab.fun only.
+Agents must never invent supply, price, contract address, snapshot timing, eligibility, allocation, edition size, or opening date. Never describe launch or NFT holder phase as live before official announcement on synthlab.fun.

@@ -6,5 +6,6 @@ Programme: https://synthlab.fun/collection
 Listening room: https://synthlab.fun/sound
 Programme notes: https://synthlab.fun/docs
 Curatorial essay: https://synthlab.fun/whitepaper
-Token status: https://synthlab.fun/tokenomics
-Status: Whitelist open, one entry per wallet. Mint Soon, edition forthcoming. No contract deployed yet. No token launched yet. Edition size and price unannounced.
+Tokenomics: https://synthlab.fun/tokenomics
+Swap status: https://synthlab.fun/swap
+Status: Token first on Hookit, home chain Ink. Launch Soon, not live yet. No contract deployed yet, no token launched yet. NFT holder phase follows after launch; snapshot timing, eligibility, and allocation to be announced. Whitelist open, one entry per wallet, entry guarantees no allocation. Supply, price, edition size, and dates unannounced.
