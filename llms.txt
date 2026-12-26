@@ -4,6 +4,7 @@ Website: https://synthlab.fun
 Claim NFT: https://synthlab.fun/claim
 Snapshot record: https://synthlab.fun/whitelist
 Eligible list: https://synthlab.fun/data/eligible.txt
+OpenSea collection: https://opensea.io/collection/synthlab-listening-room
 Programme: https://synthlab.fun/collection
 Listening room: https://synthlab.fun/sound
 Programme notes: https://synthlab.fun/docs
