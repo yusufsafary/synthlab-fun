@@ -1,11 +1,13 @@
 # SYNTHLAB
 A gallery of generative works, each accession drawn and voiced from seed, on Ink.
 Website: https://synthlab.fun
-Whitelist: https://synthlab.fun/whitelist
+Claim NFT: https://synthlab.fun/claim
+Snapshot record: https://synthlab.fun/whitelist
+Eligible list: https://synthlab.fun/data/eligible.txt
 Programme: https://synthlab.fun/collection
 Listening room: https://synthlab.fun/sound
 Programme notes: https://synthlab.fun/docs
 Curatorial essay: https://synthlab.fun/whitepaper
 Tokenomics: https://synthlab.fun/tokenomics
-Swap status: https://synthlab.fun/swap
-Status: Token first on Hookit, home chain Ink. Launching today, 15:00 UTC, not live yet. No contract deployed yet, no token launched yet. NFT holder phase follows after launch; snapshot timing, eligibility, and allocation to be announced. Whitelist open, one entry per wallet, entry guarantees no allocation. Supply, price, and edition size unannounced. Launching today, 15:00 UTC.
+Swap verification: https://synthlab.fun/swap
+Status: $SYNTH LIVE on Hookit, home chain Ink. Official token contract 0x7dFa8Ea6D93B1012E2Bae4DF512ebD84FfD71108, supply 1,000,000,000. NFT collection SYNTHLAB Listening Room, supply 1,111, contract 0x3049803Ac0d3C78B0a0fa2519BB2EA41F15E6D9D, royalty 5%. Snapshot block 64,768,968 recorded 841 eligible wallets, 1 free NFT each, claim 26 Dec 2026 12:00 UTC to 2 Jan 2027 12:00 UTC on OpenSea. Classes: First Tone 611, Resonance 333, Harmonic Chamber 111, Pure Frequency 56. Allocation beyond snapshot claim unannounced.

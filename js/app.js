@@ -73,3 +73,59 @@ document.querySelectorAll('.wl-form').forEach(function(form){
   }catch(e){status.textContent='Network error. Please try again.';status.classList.add('err');btn.disabled=false;btn.textContent='JOIN WHITELIST'}
  });
 });
+/* v5 claim countdown, checker, copy */
+(function(){
+ var start=new Date('2026-12-26T12:00:00Z').getTime();
+ var end=new Date('2027-01-02T12:00:00Z').getTime();
+ function pad(n){return String(n).padStart(2,'0')}
+ function tick(){
+  var now=Date.now();var label=document.getElementById('countLabel');
+  var target=now<start?start:end;var diff=Math.max(0,target-now);
+  var d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),
+      m=Math.floor(diff%3600000/60000),sec=Math.floor(diff%60000/1000);
+  var set=function(id,v){var e=document.getElementById(id);if(e)e.textContent=v};
+  set('cdD',pad(d));set('cdH',pad(h));set('cdM',pad(m));set('cdS',pad(sec));
+  if(label)label.textContent=now<start?'CLAIM OPENS IN':(now<end?'CLAIM LIVE · CLOSES IN':'CLAIM CLOSED');
+  document.querySelectorAll('.claim-state').forEach(function(e){
+   e.textContent=now<start?'OPENS 26 DEC 2026 · 12:00 UTC':(now<end?'CLAIM LIVE NOW':'CLAIM CLOSED 2 JAN 2027 · 12:00 UTC')});
+ }
+ tick();setInterval(tick,1000);
+ var eligible=null;
+ function loadEligible(){
+  if(eligible)return Promise.resolve(eligible);
+  return fetch('/data/eligible.json?v=7').then(function(r){if(!r.ok)throw new Error('load');return r.json()})
+   .then(function(list){eligible=new Set(list.map(function(a){return a.toLowerCase()}));return eligible});
+ }
+ document.querySelectorAll('.check-form').forEach(function(form){
+  form.addEventListener('submit',function(ev){
+   ev.preventDefault();
+   var input=form.querySelector('input[name=wallet]');
+   var out=form.parentElement.querySelector('.check-result');
+   var wallet=input.value.trim();
+   out.className='check-result show';
+   if(!/^0x[0-9a-fA-F]{40}$/.test(wallet)){
+    out.classList.add('no');out.innerHTML='<b>Check address</b>Enter a valid EVM wallet: 0x plus 40 hex characters.';return}
+   out.innerHTML='<b>Reading snapshot record</b>841 eligible wallets, one free claim each.';
+   loadEligible().then(function(set){
+    if(set.has(wallet.toLowerCase())){
+     out.className='check-result show ok';
+     out.innerHTML='<b>Eligible · 1 free</b>Wallet <span class="addr">'+wallet+'</span> holds a seat in Listening Room. Claim opens 26 Dec 2026, 12:00 UTC and closes 2 Jan 2027, 12:00 UTC on OpenSea.';
+    }else{
+     out.className='check-result show no';
+     out.innerHTML='<b>Not in snapshot</b>Wallet <span class="addr">'+wallet+'</span> was not recorded among 841 eligible $SYNTH holders at snapshot block 64,768,968.';
+    }
+   }).catch(function(){
+    out.className='check-result show no';
+    out.innerHTML='<b>Record unavailable</b>Eligible list failed to load. Retry, or read <a href="/data/eligible.txt" style="text-decoration:underline">eligible.txt</a> directly.';
+   });
+  });
+ });
+ document.querySelectorAll('[data-copy]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+   var v=btn.getAttribute('data-copy');
+   function done(){btn.textContent='COPIED';setTimeout(function(){btn.textContent='COPY'},1600)}
+   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(done).catch(done)}
+   else{var t=document.createElement('textarea');t.value=v;document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(e){}t.remove();done()}
+  });
+ });
+})();
