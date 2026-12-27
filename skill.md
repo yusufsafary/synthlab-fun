@@ -4,6 +4,7 @@ Synthlab is a gallery of generative works on Ink. Each accession is drawn and vo
 
 ## Status
 - Website: https://synthlab.fun
+- X: https://x.com/synthlabink (@synthlabink)
 - Claim page: https://synthlab.fun/claim
 - Token: $SYNTH LIVE on Hookit, home chain Ink (57073)
 - Official token contract: 0x7dFa8Ea6D93B1012E2Bae4DF512ebD84FfD71108
