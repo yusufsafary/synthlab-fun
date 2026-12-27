@@ -1,6 +1,7 @@
 # SYNTHLAB
 A gallery of generative works, each accession drawn and voiced from seed, on Ink.
 Website: https://synthlab.fun
+X: https://x.com/synthlabink (@synthlabink)
 Claim NFT: https://synthlab.fun/claim
 Snapshot record: https://synthlab.fun/whitelist
 Eligible list: https://synthlab.fun/data/eligible.txt
